@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Article-Web-Scraping
 
 ## About The Project
@@ -140,3 +141,6 @@ GitHub: [https://github.com/EngineerFabrice](https://github.com/EngineerFabrice)
 ## Acknowledgements
 
 A special thanks to **The Guardian** for providing the open API, and to everyone who contributed ideas and feedback in making this project better.
+=======
+# Article-Web-Scraping
+>>>>>>> cc21085a076f85cdc1f3032279a51d3498248483
